@@ -22,6 +22,14 @@ body {
     overflow-x: hidden;
 }
 
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    pointer-events: none;
+}
+
 a {
     color: #aee7ff;
     text-decoration: none;
@@ -90,7 +98,15 @@ a:hover {
     font-size: 0.9rem;
     letter-spacing: 0.2em;
     text-transform: uppercase;
-    margin: 0;
+    line-height: 1.6;
+}
+
+.hero-label a {
+    margin-inline-start: 1ch;
+    letter-spacing: normal;
+    text-transform: none;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
 }
 
 h1 {
